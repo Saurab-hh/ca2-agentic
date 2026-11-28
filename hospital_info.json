@@ -1,0 +1,44 @@
+{
+  "hospital_wide": {
+    "intake_instructions": "Register at the front desk 15 minutes before your slot. Wear a mask in the waiting area. Tell the nurse about any allergies and regular medicines.",
+    "what_to_bring": "Government photo ID, previous medical records, a list of current medicines, and your insurance card if you have one."
+  },
+  "departments": {
+    "General Medicine": {
+      "keywords": ["fever", "cold", "cough", "tired", "fatigue", "weakness", "body ache", "headache", "stomach", "nausea", "vomiting", "diarrhea", "dizzy", "sore", "checkup", "check-up", "infection"],
+      "intake_instructions": "Go to the OPD counter on Floor 1, Block A. A nurse will record your temperature, blood pressure and weight before you meet the doctor. Do not eat heavy food if blood tests may be needed.",
+      "what_to_bring": "Photo ID, list of medicines you are taking, any recent test reports, and a note of when your symptoms began.",
+      "slot_times": ["10:00", "11:30", "15:00"]
+    },
+    "Orthopaedics": {
+      "keywords": ["bone", "joint", "knee", "shoulder", "back pain", "backache", "neck pain", "ankle", "wrist", "hip", "fracture", "sprain", "twisted", "swelling", "muscle", "spine", "elbow"],
+      "intake_instructions": "Go to the Orthopaedics desk on Floor 2, Block B. Wear loose clothing so the area can be examined. Avoid applying creams or oils on the area before the visit.",
+      "what_to_bring": "Any X-ray, MRI or scan films and reports, a list of medicines, and details of any recent fall or injury.",
+      "slot_times": ["09:30", "12:00", "16:00"]
+    },
+    "ENT": {
+      "keywords": ["ear", "nose", "throat", "sinus", "hearing", "tonsil", "voice", "hoarse", "blocked nose", "runny nose", "earache", "swallow", "snoring", "smell"],
+      "intake_instructions": "Go to the ENT clinic on Floor 1, Block C. Do not put drops or cotton in the ear before the visit. A short hearing check may be done at the clinic.",
+      "what_to_bring": "Previous ENT or audiology reports, a list of medicines, and any ear drops or sprays you currently use.",
+      "slot_times": ["10:30", "13:00", "15:30"]
+    },
+    "Dermatology": {
+      "keywords": ["skin", "rash", "itch", "itching", "acne", "pimple", "hair", "scalp", "allergy", "eczema", "patch", "hives", "nail", "dandruff", "mole"],
+      "intake_instructions": "Go to the Dermatology clinic on Floor 3, Block B. Do not apply makeup or new creams on the affected area before the visit. The doctor may take photos of the area with your consent.",
+      "what_to_bring": "Names of skin products or creams you use, previous skin reports, and photos showing how the problem looked earlier if you have them.",
+      "slot_times": ["11:00", "14:00", "16:30"]
+    },
+    "Ophthalmology": {
+      "keywords": ["eye", "vision", "blurry", "blur", "glasses", "red eye", "watering", "eyesight", "contact lens", "dry eyes", "squint"],
+      "intake_instructions": "Go to the Eye clinic on Floor 2, Block C. Eye drops may be used to widen the pupil, so please arrange someone to accompany you as vision may be blurred afterwards. Do not wear contact lenses on the day.",
+      "what_to_bring": "Your current glasses, previous eye prescriptions, and a list of any eye drops you use.",
+      "slot_times": ["09:00", "12:30", "15:00"]
+    },
+    "Paediatrics": {
+      "keywords": [],
+      "intake_instructions": "Go to the Children's OPD on Floor 1, Block D. A parent or guardian must stay with the child. Weight and height are recorded at the counter.",
+      "what_to_bring": "The child's vaccination card, birth certificate or ID, previous reports, and a list of any medicines given recently.",
+      "slot_times": ["10:00", "12:00", "14:30"]
+    }
+  }
+}
